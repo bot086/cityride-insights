@@ -1,0 +1,6 @@
+fastapi
+uvicorn==0.38.0
+pandas
+pyarrow
+aiofiles
+python-multipart
