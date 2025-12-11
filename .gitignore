@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data and parquet (ignore raw/generated data; adjust if you intentionally want to push small files)
+data/parquet/
+data/raw/*.csv
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Logs
+*.log

@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: cityride-backend
+    env: python
+    region: singapore
+    buildCommand: pip install -r backend/app/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
